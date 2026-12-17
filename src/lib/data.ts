@@ -276,16 +276,6 @@ export const products = [
     overview: "The backend repository for Buka Finder — a high-performance Go + Gin REST API managing food delivery restaurants, menus, UUID v4 resources, and kobo-based billing.",
     tags: ["Go", "Gin", "PostgreSQL", "REST API"],
   },
-  {
-    slug: "maltinee",
-    name: "Maltinee",
-    emoji: "phone",
-    url: "https://maltinee--w0qe1l17uf.expo.app/",
-    iconBg: "rgba(20, 184, 166, 0.1)",
-    iconColor: "#14B8A6",
-    overview: "A mobile product experience built with Expo.",
-    tags: ["Mobile App", "Expo", "React Native"],
-  },
 ]
 
 export const capabilities = [
